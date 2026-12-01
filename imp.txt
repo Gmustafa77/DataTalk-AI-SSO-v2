@@ -1,0 +1,25 @@
+I want to migrate my existing application from a Healthcare Appeals dataset to a Finance-related dataset. I will upload the new finance dataset for your reference.
+Please analyze the existing project structure, source code, and uploaded finance dataset before making any changes.
+Key Requirements
+
+1. Replace the Dataset: Remove the dependency on the existing Healthcare Appeals dataset and integrate the newly uploaded Finance dataset.
+2. Update All Tabs: Review every tab, dashboard, and section in the application. Update the KPIs, charts, tables, filters, metrics, labels, and analytical logic according to the new finance dataset.
+3. Preserve Existing Functionalities: All existing application functionalities must remain exactly as they are. Do not remove, disable, or compromise any existing features.
+4. Dynamic Data Analysis: Ensure that all chatbot queries, SQL generation, AI insights, visualizations, and analytical responses work correctly with the new finance dataset.
+5. Finance-Specific Analytics: Adapt the application to relevant financial metrics and business insights based on the available dataset columns. Do not introduce metrics that cannot be calculated from the uploaded data.
+6. Maintain Existing UI/UX: Keep the current application design, layout, navigation, styling, and overall user experience unchanged. Only update the content and analytical components required for the finance dataset.
+7. Update Backend Logic: Modify dataset references, SQL queries, prompts, column mappings, data-processing logic, and other relevant components wherever necessary.
+8. Validate Everything: Test every tab, visualization, filter, chatbot interaction, export functionality, and existing feature to ensure everything works correctly with the finance dataset.
+
+Important Instructions
+
+* Do not rebuild the application from scratch.
+* Do not unnecessarily modify the existing architecture or project structure.
+* Do not remove or change any existing functionality.
+* Do not hardcode finance-specific assumptions without checking the dataset.
+* Reuse existing components and logic wherever possible.
+* Maintain backward compatibility wherever applicable.
+
+Expected Outcome
+I want the same application with the same UI, architecture, and existing functionalities, but completely transformed from a Healthcare Appeals Analytics application into a Finance Analytics application.
+The only major change should be the dataset and the corresponding business logic, KPIs, visualizations, and analytical content required to support finance-related analysis.
